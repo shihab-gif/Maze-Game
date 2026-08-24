@@ -1,2 +1,2 @@
 # Maze-Game
-A graphical Maze Game developed using C and SDL2.
+A graphical Maze Game developed using C .
